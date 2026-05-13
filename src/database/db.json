@@ -1,38 +1,8 @@
 [
     {
         "id": 1,
-        "name": "Apple iPhone 15 Pro",
-        "price": 1299,
-        "description": "The Apple iPhone 15 Pro features a powerful A17 Pro chip, titanium body, advanced camera system, and Super Retina XDR display."
-    },
-    {
-        "id": 2,
-        "name": "Product Test-3",
+        "name": "Product Test-1",
         "description": "description",
-        "price": 700
-    },
-    {
-        "id": 3,
-        "name": "Sony WH-1000XM5 Headphones",
-        "price": 399,
-        "description": "Sony WH-1000XM5 offers industry-leading noise cancellation, premium sound quality, and long battery life for music lovers."
-    },
-    {
-        "id": 1778652592921,
-        "name": "Product Test",
-        "description": "description",
-        "price": 35000
-    },
-    {
-        "id": 1778652637201,
-        "name": "Product Test",
-        "description": "description",
-        "price": 35000
-    },
-    {
-        "id": 1778652846587,
-        "name": "Product Test-3",
-        "description": "description",
-        "price": 500
+        "price": 1000
     }
 ]
